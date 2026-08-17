@@ -1,0 +1,7 @@
+version: "1.0"
+project: flyrank-capstone-image-relevance
+track: backend-ai-engineering
+run: python -m app.main
+seed: python -m app.seed
+test: pytest
+base_url: http://localhost:8000
